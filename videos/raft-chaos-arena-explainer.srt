@@ -1,0 +1,163 @@
+1
+00:00:00,287 --> 00:00:04,997
+Raft Chaos Arena simulates a small
+distributed database, in five nodes.
+
+2
+00:00:05,243 --> 00:00:08,253
+You give it a broken rule,
+and it counts the seeds that break.
+
+3
+00:00:09,120 --> 00:00:12,450
+Every node runs on a fixed clock
+and a seeded random source.
+
+4
+00:00:13,621 --> 00:00:15,991
+Two hundred and sixty eight
+tests pass across twelve files.
+
+5
+00:00:16,137 --> 00:00:17,907
+The type check reports no errors.
+
+6
+00:00:18,193 --> 00:00:21,803
+All of that is green,
+and a real bug can still hide inside it.
+
+7
+00:00:22,520 --> 00:00:25,530
+The hunt tool plants one bug,
+then replays sixty seeds.
+
+8
+00:00:25,851 --> 00:00:27,841
+With every bug off, all sixty pass.
+
+9
+00:00:28,097 --> 00:00:30,787
+Turn on the missing log check,
+and twenty one fail.
+
+10
+00:00:30,993 --> 00:00:33,743
+The first is seed five,
+at tick three hundred and thirty eight.
+
+11
+00:00:34,384 --> 00:00:36,414
+A leader was missing a committed entry.
+
+12
+00:00:37,187 --> 00:00:40,237
+The experiment table crosses
+each bug with an attacker.
+
+13
+00:00:40,573 --> 00:00:42,143
+Each cell runs two hundred seeds.
+
+14
+00:00:42,479 --> 00:00:46,129
+The missing log check, with a random
+attacker, breaks eighty nine of them.
+
+15
+00:00:46,240 --> 00:00:49,350
+On average that takes about a
+hundred and forty nine actions.
+
+16
+00:00:49,861 --> 00:00:51,571
+The scripted attacker never gets there.
+
+17
+00:00:52,320 --> 00:00:55,310
+The arena is the same
+engine with buttons on top.
+
+18
+00:00:55,511 --> 00:00:58,561
+Write a value, kill the leader,
+and watch a new one take over.
+
+19
+00:00:58,732 --> 00:01:01,642
+Then add a partition,
+and drop messages while it heals.
+
+20
+00:01:01,908 --> 00:01:05,318
+The screen keeps a score,
+and a live feed of every fault you sent.
+
+21
+00:01:05,534 --> 00:01:08,824
+The timeline lets you scrub back
+to the tick before things broke.
+
+22
+00:01:09,654 --> 00:01:13,284
+A recorded session stores every
+action and the tick it landed on.
+
+23
+00:01:13,420 --> 00:01:17,210
+Replay feeds those actions back
+into the engine in the same order.
+
+24
+00:01:17,396 --> 00:01:20,566
+On a clean engine,
+it reproduces the same score and ticks.
+
+25
+00:01:21,454 --> 00:01:25,984
+The arena also runs as a small server
+that speaks the model context protocol.
+
+26
+00:01:26,420 --> 00:01:29,990
+An agent can read cluster state
+and send one fault at a time.
+
+27
+00:01:30,151 --> 00:01:32,021
+One recorded run made ten actions.
+
+28
+00:01:32,307 --> 00:01:34,267
+At tick eighty five it
+found two violations,
+
+29
+00:01:34,267 --> 00:01:36,797
+and the log showed the missing entry.
+
+30
+00:01:37,620 --> 00:01:41,270
+The project ships a dashboard,
+a bug log, and a design document.
+
+31
+00:01:41,481 --> 00:01:44,211
+Each one is written down next
+to the code it describes.
+
+32
+00:01:45,254 --> 00:01:48,264
+Green tests show your rules
+agree with your implementation.
+
+33
+00:01:48,725 --> 00:01:52,095
+A seeded hunt asks a different question:
+which seeds disagree.
+
+34
+00:01:52,431 --> 00:01:55,241
+That is the whole idea
+behind Raft Chaos Arena.
+

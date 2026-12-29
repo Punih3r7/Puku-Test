@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puku Test</title>
+<style>
+  :root { color-scheme: light dark; --bg:#f6f7f9; --card:#fff; --ink:#15181d; --mute:#5d6673; --line:#dde1e7; --acc:#2557d6; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f1216; --card:#181c22; --ink:#e8ebf0; --mute:#97a1ae; --line:#2a3039; --acc:#7da2ff; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:1000px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { margin:0 0 4px; font-size:28px; } h2 { margin:36px 0 12px; font-size:20px; }
+  p.sub { margin:0; color:var(--mute); }
+  .play { display:inline-block; margin-top:14px; padding:10px 18px; background:var(--acc); color:#fff; border-radius:8px; text-decoration:none; font-weight:600; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px; }
+  .card h3 { margin:0 0 8px; font-size:15px; } .card video { width:100%; border-radius:6px; background:#000; }
+  .card small { color:var(--mute); } .card a { color:var(--acc); }
+  .vert video { aspect-ratio:9/16; object-fit:contain; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Puku Test</h1>
+  <p class="sub">A playable browser game and the videos Puku made.</p>
+
+  <h2>Game</h2>
+  <p>Arena Shooter: a first-person wave shooter built with Three.js. Desktop browser, mouse and keyboard.</p>
+  <a class="play" href="game/">Play Arena Shooter</a>
+
+  <h2>Videos</h2>
+  <div class="grid">
+    <div class="card"><h3>Arena Shooter gameplay</h3><video controls preload="none" src="videos/arena-shooter-gameplay.mp4"></video></div>
+    <div class="card"><h3>Raft Chaos Arena demo</h3><video controls preload="none" src="videos/raft-chaos-arena-demo.mp4"></video></div>
+    <div class="card"><h3>Raft Chaos Arena explainer</h3><video controls preload="none" src="videos/raft-chaos-arena-explainer.mp4"></video><small><a href="videos/raft-chaos-arena-explainer.srt">subtitles</a></small></div>
+    <div class="card"><h3>The Cartographer of Small Things</h3><video controls preload="none" src="videos/the-cartographer-of-small-things.mp4"></video><small><a href="videos/the-cartographer-of-small-things.srt">subtitles</a></small></div>
+    <div class="card"><h3>The Girl Who Lit the Dawn</h3><video controls preload="none" src="videos/the-girl-who-lit-the-dawn.mp4"></video><small><a href="videos/the-girl-who-lit-the-dawn.srt">subtitles</a></small></div>
+    <div class="card"><h3>The Lamplighter of Low Tide</h3><video controls preload="none" src="videos/the-lamplighter-of-low-tide.mp4"></video><small><a href="videos/the-lamplighter-of-low-tide.srt">subtitles</a></small></div>
+  </div>
+
+  <h2>Vertical cuts (for Shorts, Reels, TikTok)</h2>
+  <div class="grid vert">
+    <div class="card"><h3>Raft Chaos Arena explainer</h3><video controls preload="none" src="videos/raft-chaos-arena-explainer-vertical.mp4"></video></div>
+    <div class="card"><h3>The Cartographer of Small Things</h3><video controls preload="none" src="videos/the-cartographer-of-small-things-vertical.mp4"></video></div>
+    <div class="card"><h3>The Girl Who Lit the Dawn</h3><video controls preload="none" src="videos/the-girl-who-lit-the-dawn-vertical.mp4"></video></div>
+    <div class="card"><h3>The Lamplighter of Low Tide</h3><video controls preload="none" src="videos/the-lamplighter-of-low-tide-vertical.mp4"></video></div>
+  </div>
+</main>
+</body>
+</html>
