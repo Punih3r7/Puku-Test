@@ -10,10 +10,10 @@ Puku-Test/
 ├── index.html          Landing page: the game and its gameplay video only
 ├── README.md           This file
 ├── game/               Games
-│   ├── index.html      Current Arena Shooter (latest version, playable)
-│   ├── src/            Game code
-│   ├── assets/         Models and other assets
-│   └── vendor/three/   Three.js (MIT), so it runs on Pages with no build step
+│   ├── index.html      Current game: Isle of Ashlight, Days Gone style (latest, playable)
+│   ├── assets/         Built game code (Vite build, relative paths)
+│   ├── README.md       Controls and what works
+│   └── versions/v1/    Earlier version: Arena Shooter (self-contained, with vendor/three)
 └── videos/             All videos, by how they were made
     ├── game/           Gameplay recordings and trailers
     ├── normal/         Made the normal way
@@ -28,7 +28,8 @@ Reels and TikTok) and `<name>.srt` (subtitles) beside it.
 
 | Item | Where |
 | --- | --- |
-| Arena Shooter (playable) | `game/` |
+| Isle of Ashlight, Days Gone style (playable) | `game/` |
+| Arena Shooter (earlier version, playable) | `game/versions/v1/` |
 | Arena Shooter gameplay | `videos/game/arena-shooter-gameplay.mp4` |
 | Raft Chaos Arena demo | `videos/normal/raft-chaos-arena-demo.mp4` |
 | Raft Chaos Arena explainer | `videos/normal/raft-chaos-arena-explainer*.mp4` |
